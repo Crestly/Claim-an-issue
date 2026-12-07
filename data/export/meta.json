@@ -1,12 +1,12 @@
 {
  "counts": {
-  "claimed": 1022,
-  "issues": 2254,
+  "claimed": 1009,
+  "issues": 2245,
   "open": 609,
   "orgs_with_issues": 26,
   "repos": 303,
   "restricted": 18,
-  "stale_claim": 605
+  "stale_claim": 609
  },
  "data_version": "v1",
  "eval": {
@@ -20,11 +20,11 @@
   "recall_open": null,
   "sample_date": null
  },
- "generated_at": "2026-12-06T10:33:33Z",
+ "generated_at": "2026-12-07T00:26:29Z",
  "quota": {
-  "graphql_used": 231,
+  "graphql_used": 219,
   "rest_used": 0,
   "search_used": 80
  },
- "run_id": "2026-12-06-373d94"
+ "run_id": "2026-12-07-2b18a1"
 }
