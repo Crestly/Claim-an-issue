@@ -21,15 +21,15 @@
    "recall_open": null,
    "sample_date": null
   },
-  "generated_at": "2026-12-08T06:20:48Z",
+  "generated_at": "2026-12-08T22:22:37Z",
   "quota": {
-   "graphql_used": 219,
+   "graphql_used": 84,
    "rest_used": 0,
    "search_used": 80
   },
-  "run_id": "2026-12-08-45e16b"
+  "run_id": "2026-12-08-524a61"
  },
- "generated_at": "2026-12-08T06:20:48Z",
+ "generated_at": "2026-12-08T22:22:37Z",
  "license": "CC BY 4.0",
  "source_of_truth": "https://github.com",
  "version": "v1"
