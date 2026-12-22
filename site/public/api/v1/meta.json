@@ -1,13 +1,13 @@
 {
  "data": {
   "counts": {
-   "claimed": 1141,
-   "issues": 2270,
-   "open": 546,
+   "claimed": 1152,
+   "issues": 2274,
+   "open": 541,
    "orgs_with_issues": 26,
-   "repos": 317,
+   "repos": 318,
    "restricted": 19,
-   "stale_claim": 564
+   "stale_claim": 562
   },
   "data_version": "v1",
   "eval": {
@@ -21,15 +21,15 @@
    "recall_open": null,
    "sample_date": null
   },
-  "generated_at": "2026-12-22T09:18:50Z",
+  "generated_at": "2026-12-22T23:19:46Z",
   "quota": {
-   "graphql_used": 229,
+   "graphql_used": 230,
    "rest_used": 0,
    "search_used": 80
   },
-  "run_id": "2026-12-22-25d3ec"
+  "run_id": "2026-12-22-6c7080"
  },
- "generated_at": "2026-12-22T09:18:50Z",
+ "generated_at": "2026-12-22T23:19:46Z",
  "license": "CC BY 4.0",
  "source_of_truth": "https://github.com",
  "version": "v1"
