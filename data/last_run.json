@@ -1,26 +1,26 @@
 {
  "log": [
-  "17:17:42 restored from .data-branch: {'repos': 346, 'issues': 3325, 'runs': 126, 'issue_snapshots': 93078, 'repo_health_snapshots': 3480, 'claim_events': 3667}",
-  "17:17:42 start 2026-12-23-505d1f; quota rest=5000 graphql=5000",
-  "17:17:46 mapping verified: 282 ok, 1 missing: urban-energy-systems-laboratory-empa -> hues-platform",
-  "17:24:10 search budget reached during org discovery",
-  "17:24:10 org discovery: 2173 issues from 277 logins (80 calls)",
-  "17:24:10 discovery total: 2173 candidate issues",
-  "17:24:10 fetching 303 repositories",
-  "17:29:30 repos kept 278, skipped {'inactive_180d': 24, 'archived': 1}",
-  "17:29:30 enriching 2246 issues",
-  "17:30:14   500 issues; graphql remaining 4958",
-  "17:30:51   1000 issues; graphql remaining 4940",
-  "17:31:28   1500 issues; graphql remaining 4927",
-  "17:32:06   2000 issues; graphql remaining 4900",
-  "17:32:22 issues processed 2239: {'open': 532, 'stale_claim': 554, 'claimed': 1134, 'restricted': 19}",
-  "17:33:41 health measured for 40 repos",
-  "17:33:42 exported: {'repos': 319, 'issues': 2269, 'open': 535, 'claimed': 1147, 'stale_claim': 568, 'restricted': 19, 'orgs_with_issues': 25}",
-  "17:33:42 snapshot dump -> .data-branch: {'issue_snapshots': 2248, 'repo_health_snapshots': 80, 'claim_events': 80, 'repos': 347, 'issues': 3334, 'optouts': 0, 'eval_labels': 0, 'runs': 127}"
+  "22:57:00 restored from .data-branch: {'repos': 347, 'issues': 3334, 'runs': 127, 'issue_snapshots': 93087, 'repo_health_snapshots': 3520, 'claim_events': 3712}",
+  "22:57:00 start 2026-12-23-488f9b; quota rest=5000 graphql=5000",
+  "22:57:04 mapping verified: 282 ok, 1 missing: urban-energy-systems-laboratory-empa -> hues-platform",
+  "23:01:59 search budget reached during org discovery",
+  "23:01:59 org discovery: 2181 issues from 277 logins (80 calls)",
+  "23:01:59 discovery total: 2181 candidate issues",
+  "23:01:59 fetching 303 repositories",
+  "23:08:27 repos kept 278, skipped {'inactive_180d': 24, 'archived': 1}",
+  "23:08:27 enriching 2243 issues",
+  "23:09:10   500 issues; graphql remaining 4943",
+  "23:09:48   1000 issues; graphql remaining 4940",
+  "23:10:22   1500 issues; graphql remaining 4910",
+  "23:11:54   2000 issues; graphql remaining 4883",
+  "23:12:09 issues processed 2236: {'open': 528, 'stale_claim': 551, 'claimed': 1138, 'restricted': 19}",
+  "23:13:24 health measured for 40 repos",
+  "23:13:24 exported: {'repos': 319, 'issues': 2277, 'open': 534, 'claimed': 1159, 'stale_claim': 565, 'restricted': 19, 'orgs_with_issues': 25}",
+  "23:13:25 snapshot dump -> .data-branch: {'issue_snapshots': 2258, 'repo_health_snapshots': 120, 'claim_events': 93, 'repos': 347, 'issues': 3344, 'optouts': 0, 'eval_labels': 0, 'runs': 128}"
  ],
  "quota": {
   "errors": 8,
-  "graphql_remaining": 4828,
+  "graphql_remaining": 4909,
   "graphql_used": 230,
   "rest_remaining": 5000,
   "rest_used": 0,
@@ -28,14 +28,14 @@
  },
  "run": {
   "errors": 8,
-  "finished_at": "2026-12-23T17:33:41Z",
+  "finished_at": "2026-12-23T23:13:24Z",
   "graphql_used": 230,
-  "issues_seen": 2239,
+  "issues_seen": 2236,
   "notes": "{\"inactive_180d\": 24, \"archived\": 1}",
   "repos_refreshed": 278,
   "rest_used": 0,
-  "run_id": "2026-12-23-505d1f",
+  "run_id": "2026-12-23-488f9b",
   "search_used": 80,
-  "started_at": "2026-12-23T17:17:41Z"
+  "started_at": "2026-12-23T22:56:59Z"
  }
 }
